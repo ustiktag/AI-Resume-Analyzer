@@ -1,0 +1,17 @@
+Alex Morgan
+Product-minded Frontend Engineer
+alex@example.com | +1 555 010 4455
+
+Skills
+React, TypeScript, FastAPI, accessibility, testing
+
+Experience
+- Built a design system used by 4 product teams.
+- Improved dashboard load time by 38% with profiling and caching.
+- Developed onboarding flows that reduced support tickets.
+
+Education
+B.S. Computer Science
+
+Projects
+- Created a local-first finance dashboard with offline storage.
